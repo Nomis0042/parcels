@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "version": "0.5.5",
+  "version": "0.5.6",
   "zip": "nightshift-app.zip",
-  "sha256": "963462d4bbfb5a5922baab2e9497d08e1ca7e6014f77f59ccb4becdefdde8b79",
-  "size": 388761,
+  "sha256": "fe55b99d6186959831db93fea690bb2625df645bf2331efceeb75223cf20bea2",
+  "size": 388615,
   "minBoot": "0.1.0"
 }
