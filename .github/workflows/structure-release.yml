@@ -1,0 +1,19 @@
+name: Upload verified launcher 0.32.0
+on:
+  push:
+    branches: [release/structure-032]
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo '471d351f38068e2b20455ffa3b373c3e422101e9f67b873656bfab33bbf72080  nightshift-app.zip' | sha256sum --check
+          gh release upload app-0.32.0 nightshift-app.zip launcher.json
